@@ -221,7 +221,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Matthew 8:1"></A><SPAN class="verseno">1 </SPAN>When He walked down from the mountain, large crowds followed Him.</P>
 <P><A NAME="Matthew 8:2"></A><SPAN class="verseno">2 </SPAN>And look, a man with a skin disease came and bowed down to Him. "Master," he said, "if you want, you can clear up my skin."</P>
 <P><A NAME="Matthew 8:3"></A><SPAN class="verseno">3 </SPAN>Jesus put out His hand and touched him. "I want to," He said. "Be cleared up." Right away his skin disease cleared up.</P>
-<P><A NAME="Matthew 8:4"></A><SPAN class="verseno">4 </SPAN>"Make sure that you don't tell anyone," Jesus told him, "but make your way back to the priest, show yourself to him, and offer the contribution stipulated by Moses. That will be a witness to them <I>of what happened to you</I>."</P>
+<P><A NAME="Matthew 8:4"></A><SPAN class="verseno">4 </SPAN>"Make sure that you don't tell anyone," Jesus told him, "but make your way back to the priest, show yourself to him, and offer the contribution stipulated by Moses. That will be evidence to them <I>of what happened to you</I>."</P>
 <P><A NAME="Matthew 8:5"></A><SPAN class="verseno">5 </SPAN>When Jesus went into Capernaum, a lieutenant came up to Him urging Him.</P>
 <P><A NAME="Matthew 8:6"></A><SPAN class="verseno">6 </SPAN>"Master," he said, "my servant boy has been confined <I>to bed</I> in the house. He is paralyzed and being tortured dreadfully."</P>
 <P><A NAME="Matthew 8:7"></A><SPAN class="verseno">7 </SPAN>"I will come and heal him," said Jesus.</P>
@@ -309,7 +309,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Matthew 10:15"></A><SPAN class="verseno">15 </SPAN>Amen, I tell you, it will be more tolerable for the land of Sodom and Gomorrah on the day of sentencing than for that city.</P>
 <P><A NAME="Matthew 10:16"></A><SPAN class="verseno">16 </SPAN>Look, I am sending you out on this mission as sheep in the middle of wolves. Be attentive like snakes and unpolluted like doves.</P>
 <P><A NAME="Matthew 10:17"></A><SPAN class="verseno">17 </SPAN>Be cautious of people. You see, they will turn you into councils and whip you in their synagogues.</P>
-<P><A NAME="Matthew 10:18"></A><SPAN class="verseno">18 </SPAN>You will also be led before leaders and kings on account of Me for a witness to them and the non-Jews.</P>
+<P><A NAME="Matthew 10:18"></A><SPAN class="verseno">18 </SPAN>You will also be led before leaders and kings on account of Me for evidence to them and the non-Jews.</P>
 <P><A NAME="Matthew 10:19"></A><SPAN class="verseno">19 </SPAN>When they turn you in, don't worry about how or what you will speak. That will be given to you in the hour that you speak.</P>
 <P><A NAME="Matthew 10:20"></A><SPAN class="verseno">20 </SPAN>You won't be the ones speaking. Your Father's Spirit will be speaking in you.</P>
 <P><A NAME="Matthew 10:21"></A><SPAN class="verseno">21 </SPAN>A brother will turn a brother in to be put to death, and a father will turn a child in. Children will stand up against their parents and have them put to death.</P>
@@ -859,7 +859,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Matthew 24:11"></A><SPAN class="verseno">11 </SPAN>Many counterfeit preachers will rise up and mislead many.</P>
 <P><A NAME="Matthew 24:12"></A><SPAN class="verseno">12 </SPAN>Because crime will increase, the love of many will be cooled.</P>
 <P><A NAME="Matthew 24:13"></A><SPAN class="verseno">13 </SPAN>The person who persists to do what is right to the conclusion will be rescued.</P>
-<P><A NAME="Matthew 24:14"></A><SPAN class="verseno">14 </SPAN>This good news of the monarchy will be spoken publicly in the whole civilized world for a witness to all the nations, and then the conclusion will arrive.</P>
+<P><A NAME="Matthew 24:14"></A><SPAN class="verseno">14 </SPAN>This good news of the monarchy will be spoken publicly in the whole civilized world for evidence to all the nations, and then the conclusion will arrive.</P>
 <P><A NAME="Matthew 24:15"></A><SPAN class="verseno">15 </SPAN>The disgusting thing of the uninhabited time will stand in the sacred place. God stated this through the preacher Daniel. So when you see that this has happened (the person reading <I>Daniel</I> must be aware of it),</P>
 <P><A NAME="Matthew 24:16"></A><SPAN class="verseno">16 </SPAN>at that time, the people in Judea must escape into the mountains.</P>
 <P><A NAME="Matthew 24:17"></A><SPAN class="verseno">17 </SPAN>The person on top of the house must not climb down into his house to get his things,</P>
@@ -1152,7 +1152,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Mark 1:41"></A><SPAN class="verseno">41 </SPAN>Jesus had sympathy on him. He put out His hand, touched him, and told him, "I want to. Be cleared up."</P>
 <P><A NAME="Mark 1:42"></A><SPAN class="verseno">42 </SPAN>Right away the skin disease went away from him, and he was cleared up.</P>
 <P><A NAME="Mark 1:43"></A><SPAN class="verseno">43 </SPAN>After being stern with him, right away, Jesus threw him out.</P>
-<P><A NAME="Mark 1:44"></A><SPAN class="verseno">44 </SPAN>"Look, don't tell anyone anything," He said. "But make your way back to the priest, show yourself to him, and for the clearing up of your skin disease go through <I>the eight day process</I> stipulated by Moses <I>in Leviticus 14</I>. That will be a witness to them <I>of what happened to you.</I>"</P>
+<P><A NAME="Mark 1:44"></A><SPAN class="verseno">44 </SPAN>"Look, don't tell anyone anything," He said. "But make your way back to the priest, show yourself to him, and for the clearing up of your skin disease go through <I>the eight day process</I> stipulated by Moses <I>in Leviticus 14</I>. That will be evidence to them <I>of what happened to you.</I>"</P>
 <P><A NAME="Mark 1:45"></A><SPAN class="verseno">45 </SPAN>But when the man left, he began speaking in public often and thoroughly spreading the message <I>of what happened to him</I>. <I>He did this</I> so much that Jesus was no longer able to go into a city without hiding Himself. Instead He was outside in uninhabited places, and people were coming to Him from all directions.</P>
 <TITLE>Mark 2</TITLE>
 <P><A NAME="Mark 2:1"></A><SPAN class="verseno">1 </SPAN>After a few days, He went into Capernaum again. People heard that He was in a certain house,</P>
@@ -1316,7 +1316,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Mark 6:8"></A><SPAN class="verseno">8 </SPAN>He ordered them not to take anything for the road except a staff: no bread, no tote bag, no copper in their money belts <I>(copper was used as money)</I>.</P>
 <P><A NAME="Mark 6:9"></A><SPAN class="verseno">9 </SPAN>"But put some shoes on and don't put on two shirts," He also told them.</P>
 <P><A NAME="Mark 6:10"></A><SPAN class="verseno">10 </SPAN>"Whenever you go into a house, stay there until you leave that village.</P>
-<P><A NAME="Mark 6:11"></A><SPAN class="verseno">11 </SPAN>If a place doesn't accept you or listen to you, as you travel out from there, shake off the dirt beneath your feet for a witness to them. <I>Don't tell them they are wrong. Don't argue with them. Just shake off the dirt. That is enough.</I></P>
+<P><A NAME="Mark 6:11"></A><SPAN class="verseno">11 </SPAN>If a place doesn't accept you or listen to you, as you travel out from there, shake off the dirt beneath your feet for evidence to them. <I>Don't tell them they are wrong. Don't argue with them. Just shake off the dirt. That is enough.</I></P>
 <P><A NAME="Mark 6:12"></A><SPAN class="verseno">12 </SPAN>They went out to the places where Jesus sent them and spoke publicly telling them to change their ways.</P>
 <P><A NAME="Mark 6:13"></A><SPAN class="verseno">13 </SPAN>They threw many lesser deities out, dabbed olive oil on many sick people, and healed them.</P>
 <P><A NAME="Mark 6:14"></A><SPAN class="verseno">14 </SPAN>King Herod heard about it. You see, <I>Jesus'</I> name became well known. "The John who submerges," he said, "has come back to life from the dead. That's why the abilities are active in Him."</P>
@@ -1631,7 +1631,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Mark 13:6"></A><SPAN class="verseno">6 </SPAN>Many will come using My name and saying, 'I am Him.' They will mislead many.</P>
 <P><A NAME="Mark 13:7"></A><SPAN class="verseno">7 </SPAN>When you hear wars and much talk about wars, do not be alarmed. This must happen, but it is not the conclusion yet.</P>
 <P><A NAME="Mark 13:8"></A><SPAN class="verseno">8 </SPAN>You see, a nation will rise up against a nation and a monarchy against a monarchy. There will be earthquakes throughout some areas. There will be famines. These are the beginning of labor pains.</P>
-<P><A NAME="Mark 13:9"></A><SPAN class="verseno">9 </SPAN>You all must look at yourselves. Some of your own people will turn you in to councils. You will be beaten in synagogues. You will stand before leaders and kings on account of Me for a witness to them.</P>
+<P><A NAME="Mark 13:9"></A><SPAN class="verseno">9 </SPAN>You all must look at yourselves. Some of your own people will turn you in to councils. You will be beaten in synagogues. You will stand before leaders and kings on account of Me for evidence to them.</P>
 <P><A NAME="Mark 13:10"></A><SPAN class="verseno">10 </SPAN>First, it is necessary for the good news to be spoken publicly to all the nations.</P>
 <P><A NAME="Mark 13:11"></A><SPAN class="verseno">11 </SPAN>Whenever they turn you in and take you away, don't worry beforehand about what you should speak, but speak whatever is given to you in that hour. You see, you are not the ones speaking, the Sacred Spirit is.</P>
 <P><A NAME="Mark 13:12"></A><SPAN class="verseno">12 </SPAN>A brother will turn a brother in to be put to death; and a father, a child. Children will stand up against parents and put them to death.</P>
@@ -2034,7 +2034,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Luke 5:11"></A><SPAN class="verseno">11 </SPAN>After they brought the boats up on land, they left everything and followed Him.</P>
 <P><A NAME="Luke 5:12"></A><SPAN class="verseno">12 </SPAN>There was a time when He happened to be in one of the cities, and look, a man with a skin disease all over his body was there. When he saw Jesus, he got down on his face and pleaded with Him, "Master, if you want to, you can clear my skin up."</P>
 <P><A NAME="Luke 5:13"></A><SPAN class="verseno">13 </SPAN>He put out His hand and touched him. "I want to," He said. "Be cleared up." Right away the skin disease went away from him.</P>
-<P><A NAME="Luke 5:14"></A><SPAN class="verseno">14 </SPAN>Jesus ordered him not to tell anyone. "When you leave, show yourself to the priest," Jesus said, "and for the clearing up of your skin disease go through <I>the eight day process</I> just as it was stipulated by Moses <I>in Leviticus 14</I>. That will be a witness to them <I>of what happened to you.</I>"</P>
+<P><A NAME="Luke 5:14"></A><SPAN class="verseno">14 </SPAN>Jesus ordered him not to tell anyone. "When you leave, show yourself to the priest," Jesus said, "and for the clearing up of your skin disease go through <I>the eight day process</I> just as it was stipulated by Moses <I>in Leviticus 14</I>. That will be evidence to them <I>of what happened to you.</I>"</P>
 <P><A NAME="Luke 5:15"></A><SPAN class="verseno">15 </SPAN>But the message about Jesus was going through there even more. Large crowds were coming together to listen to Him and to be healed from their frailties.</P>
 <P><A NAME="Luke 5:16"></A><SPAN class="verseno">16 </SPAN>When He could, He was slipping away secretly to the uninhabited places and praying.</P>
 <P><A NAME="Luke 5:17"></A><SPAN class="verseno">17 </SPAN>During one of those days, this is what happened. He was teaching, Separatists and law teachers were sitting there (they had come from every village of Galilee and Judea, and from Jerusalem), and the Master's ability to cure was there.</P>
@@ -2223,7 +2223,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Luke 9:2"></A><SPAN class="verseno">2 </SPAN>He sent them out on a mission to speak publicly about God's monarchy and to cure the weak.</P>
 <P><A NAME="Luke 9:3"></A><SPAN class="verseno">3 </SPAN>"Take nothing for the road," He told them. "Don't take a staff, a tote bag, bread, silver, or two long undershirts (only one apiece).</P>
 <P><A NAME="Luke 9:4"></A><SPAN class="verseno">4 </SPAN>Stay there in whichever house you go into until you leave that city.</P>
-<P><A NAME="Luke 9:5"></A><SPAN class="verseno">5 </SPAN>However many don't accept you, as you leave that city, knock the dust off your feet. That will be a witness against them."</P>
+<P><A NAME="Luke 9:5"></A><SPAN class="verseno">5 </SPAN>However many don't accept you, as you leave that city, knock the dust off your feet. That will be evidence against them."</P>
 <P><A NAME="Luke 9:6"></A><SPAN class="verseno">6 </SPAN>They left and were going throughout the villages sharing good news and healing everywhere.</P>
 <P><A NAME="Luke 9:7"></A><SPAN class="verseno">7 </SPAN>Herod, the head of one of Palestine's four regions, heard all the things that were happening. He was dumbfounded because some said that John had gotten up from the dead.</P>
 <P><A NAME="Luke 9:8"></A><SPAN class="verseno">8 </SPAN>Others said that Elijah had appeared, and still others, that one of the original preachers had come back to life.</P>
@@ -2768,7 +2768,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Luke 21:10"></A><SPAN class="verseno">10 </SPAN>Then He was saying to them, "A nation will rise up against a nation and a monarchy against a monarchy.</P>
 <P><A NAME="Luke 21:11"></A><SPAN class="verseno">11 </SPAN>There will be both large earthquakes and throughout some areas, famines and diseases. There will be both fearful things and great indicators from the sky.</P>
 <P><A NAME="Luke 21:12"></A><SPAN class="verseno">12 </SPAN>Before all these things, they will put their hands on you and persecute you. They will turn you in to the synagogues, throw you in jail, and take you before kings and leaders because of My name.</P>
-<P><A NAME="Luke 21:13"></A><SPAN class="verseno">13 </SPAN>It will step out to you for a witness <I>(or in other words, it will give you a chance to tell about Me)</I>.</P>
+<P><A NAME="Luke 21:13"></A><SPAN class="verseno">13 </SPAN>It will step out to you for evidence <I>(or in other words, it will give you a chance to give evidence of Me)</I>.</P>
 <P><A NAME="Luke 21:14"></A><SPAN class="verseno">14 </SPAN>So resolve in your heart not to be concerned beforehand with how you will defend yourself.</P>
 <P><A NAME="Luke 21:15"></A><SPAN class="verseno">15 </SPAN>You see, I will give you a mouth and insight that absolutely all your opponents won't be able to stand in opposition to or say anything against.</P>
 <P><A NAME="Luke 21:16"></A><SPAN class="verseno">16 </SPAN>You will even be turned in by your parents, brothers, relatives, and friends. They will kill some of you.</P>
@@ -2847,7 +2847,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Luke 22:50"></A><SPAN class="verseno">50 </SPAN>A certain one from them struck the head priest's slave and took off his right ear.</P>
 <P><A NAME="Luke 22:51"></A><SPAN class="verseno">51 </SPAN>"Allow this for now," answered Jesus. He touched the earlobe and cured him.</P>
 <P><A NAME="Luke 22:52"></A><SPAN class="verseno">52 </SPAN>Jesus told the people who showed up to arrest Him (the head priests, captains of the temple grounds, and older men), "Did you come out with daggers and wooden clubs as if I were a bandit?</P>
-<P><A NAME="Luke 22:53"></A><SPAN class="verseno">53 </SPAN>Everyday as I was with you on the temple grounds, you didn't put your hands on Me. But this is your hour. This is the authority of the darkness.</P>
+<P><A NAME="Luke 22:53"></A><SPAN class="verseno">53 </SPAN>Everyday as I was with you on the temple grounds, you didn't put your hands out <I>and arrest</I> Me. But this is your hour. This is the authority of the darkness.</P>
 <P><A NAME="Luke 22:54"></A><SPAN class="verseno">54 </SPAN>After they apprehended Him, they led Him away and brought Him into the head priest's house. Peter was following at a distance.</P>
 <P><A NAME="Luke 22:55"></A><SPAN class="verseno">55 </SPAN>When they lit a fire in the middle of the courtyard and were seated around it, Peter was sitting in the middle of them.</P>
 <P><A NAME="Luke 22:56"></A><SPAN class="verseno">56 </SPAN>A certain servant girl saw him sitting near the light and stared at him. "This person was with Him too," she said.</P>
@@ -4012,7 +4012,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Acts 4:30"></A><SPAN class="verseno">30 </SPAN>as You put out Your hand to cure and as proofs and incredible things happen through Your Sacred Servant Boy's name, Jesus."</P>
 <P><A NAME="Acts 4:31"></A><SPAN class="verseno">31 </SPAN>And when they pleaded for these things, the place in which they had been gathered was disturbed, every single one of them were filled with the Sacred Spirit, and they were speaking God's message with a clear public statement.</P>
 <P><A NAME="Acts 4:32"></A><SPAN class="verseno">32 </SPAN>The heart and soul of the large number of people who trusted were one. And not even one person was saying that any of the things he had were his own, but they shared absolutely everything that they had.</P>
-<P><A NAME="Acts 4:33"></A><SPAN class="verseno">33 </SPAN>The missionaries with great ability were giving out what they witnessed of the Master Jesus' return back to life. Great generosity was on them all.</P>
+<P><A NAME="Acts 4:33"></A><SPAN class="verseno">33 </SPAN>The missionaries with great ability were giving out the evidence of the Master Jesus' return back to life. Great generosity was on them all.</P>
 <P><A NAME="Acts 4:34"></A><SPAN class="verseno">34 </SPAN>You see, no one among them was destitute either. You see, all that were property owners of parcels of land or houses, put them up for sale. They were bringing the money</P>
 <P><A NAME="Acts 4:35"></A><SPAN class="verseno">35 </SPAN>and placing it at the missionaries' feet. It was being passed out to each person, to each and every one, whoever was having a need.</P>
 <P><A NAME="Acts 4:36"></A><SPAN class="verseno">36 </SPAN>Joseph (the one that the missionaries also called Barnabas which is <I>Aramaic</I> and translated as 'son of encouragement') was one of them. He was a Levite and a Cyprian <I>(from the island of Cyprus)</I> by birth.</P>
@@ -4120,7 +4120,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Acts 7:41"></A><SPAN class="verseno">41 </SPAN>In those days, they made a calf, took a sacrifice up to the idol, and were celebrating in the actions of their hands <I>because their hands had made a god</I>.</P>
 <P><A NAME="Acts 7:42"></A><SPAN class="verseno">42 </SPAN>God turned and gave them up to the army of stars in the sky <I>so they could worship the stars instead of Him</I>. They ministered to them. This is just what has been written in a scroll of the preachers, 'You didn't offer slaughtered animals and sacrifices up to Me forty years in the backcountry, house of Israel, did you?</P>
 <P><A NAME="Acts 7:43"></A><SPAN class="verseno">43 </SPAN>You also took up the tent of Molech <I>(a god of the Amorites)</I> and the constellation of your god, Remphan <I>(an Egyptian god)</I>. You made copies of them and were bowing down to them. I will resettle you on that side of Babylon' <I>(Amos 5:25-27)</I>.</P>
-<P><A NAME="Acts 7:44"></A><SPAN class="verseno">44 </SPAN>In the backcountry, our fathers had the tent of the witness <I>(a visible witness and proof of God's tent in heaven)</I>. It was made just as the One who spoke to Moses specifically assigned for it to be made, aligned with the copy that he had seen.</P>
+<P><A NAME="Acts 7:44"></A><SPAN class="verseno">44 </SPAN>In the backcountry, our fathers had the tent of the evidence. It was made just as the One who spoke to Moses specifically assigned for it to be made, aligned with the copy that he had seen.</P>
 <P><A NAME="Acts 7:45"></A><SPAN class="verseno">45 </SPAN>With Joshua, they also brought it here. It was passed down in succession to our fathers in our permanent possession of the nations, <I>nations</I> that God pushed out away from our fathers' face until the days of David.</P>
 <P><A NAME="Acts 7:46"></A><SPAN class="verseno">46 </SPAN>David found generosity in God's sight and asked if he could find a shelter for Jacob's God.</P>
 <P><A NAME="Acts 7:47"></A><SPAN class="verseno">47 </SPAN>Solomon built Him a house.</P>
@@ -5826,7 +5826,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Second Corinthians 1:9"></A><SPAN class="verseno">9 </SPAN>But we ourselves have had the sentence of death on ourselves so that we won't be confident based on ourselves, but we will be confident based on the God who gets the dead up.</P>
 <P><A NAME="Second Corinthians 1:10"></A><SPAN class="verseno">10 </SPAN>He saved us from such a great death, and He will save us in the future. In Him, we have anticipated that He also will still save</P>
 <P><A NAME="Second Corinthians 1:11"></A><SPAN class="verseno">11 </SPAN>as you also work quietly together in your plea on our behalf so that the gift to us from many faces through many methods might be thankfulness for us.</P>
-<P><A NAME="Second Corinthians 1:12"></A><SPAN class="verseno">12 </SPAN>You see, this is what we brag about, it is what our conscience witnesses, that we were busy in the world and much more toward you with dedication and a genuineness of God. It was not in physical insight, but in God's generosity.</P>
+<P><A NAME="Second Corinthians 1:12"></A><SPAN class="verseno">12 </SPAN>You see, this is what we brag about, the evidence of our conscience, that we were busy in the world and much more toward you with dedication and a genuineness of God. It was not in physical insight, but in God's generosity.</P>
 <P><A NAME="Second Corinthians 1:13"></A><SPAN class="verseno">13 </SPAN>We are not writing you anything other than what you are reading or also correctly understanding. I am anticipating that you will correctly understand it until the conclusion,</P>
 <P><A NAME="Second Corinthians 1:14"></A><SPAN class="verseno">14 </SPAN>just as you also correctly understood a part of us, because we are one of the things you brag about, exactly as you are also one of the things we brag about in the day of our Master Jesus.</P>
 <P><A NAME="Second Corinthians 1:15"></A><SPAN class="verseno">15 </SPAN>And with this confidence, I was intending to come to you previously so that you might have generosity a second time,</P>
@@ -6008,7 +6008,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Second Corinthians 10:11"></A><SPAN class="verseno">11 </SPAN>This type of person must consider this, that such as we are with the message through letters being away from you, this is how we will also be in action as we are beside you.</P>
 <P><A NAME="Second Corinthians 10:12"></A><SPAN class="verseno">12 </SPAN>You see, we don't dare to decide that we are among some who endorse themselves or <I>dare</I> to compare ourselves with them. But they, who measure themselves among themselves and compare themselves to themselves, don't understand.</P>
 <P><A NAME="Second Corinthians 10:13"></A><SPAN class="verseno">13 </SPAN>We won't brag of the things that have no measurement, but <I>we will brag</I> aligned with the measurement of the territory that the God of measurement allocated to us to reach even out to you.</P>
-<P><A NAME="Second Corinthians 10:14"></A><SPAN class="verseno">14 </SPAN>You see, it is not as if we are overextending ourselves and not reaching to you. We actually already came out to you with the good news of the Anointed King.</P>
+<P><A NAME="Second Corinthians 10:14"></A><SPAN class="verseno">14 </SPAN>You see, it is not as if we are overstretching ourselves and not reaching to you. We actually already came out to you with the good news of the Anointed King.</P>
 <P><A NAME="Second Corinthians 10:15"></A><SPAN class="verseno">15 </SPAN>We aren't bragging of the things that have no measurement (in labors belonging to others), but we anticipate that your growing trust will become great in you throughout our territory to an overflow</P>
 <P><A NAME="Second Corinthians 10:16"></A><SPAN class="verseno">16 </SPAN>to share good news to the places beyond you and not to brag about the places that are ready in someone else's territory.</P>
 <P><A NAME="Second Corinthians 10:17"></A><SPAN class="verseno">17 </SPAN>The person who brags must brag in the Master.</P>
@@ -6711,7 +6711,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Second Thessalonians 1:7"></A><SPAN class="verseno">7 </SPAN>and relief to you (the people going through hard times) with us in the uncovering of the Master Jesus from heaven with angels of His ability.</P>
 <P><A NAME="Second Thessalonians 1:8"></A><SPAN class="verseno">8 </SPAN>In the fire of a blaze, He will retaliate against the people who don't know God and the people who don't obey the good news of our Master Jesus.</P>
 <P><A NAME="Second Thessalonians 1:9"></A><SPAN class="verseno">9 </SPAN>In fact, they will pay the penalty <I>of their disobedience and face</I> justice: destruction that spans all time away from the face of the Master and away from the magnificence of His strength.</P>
-<P><A NAME="Second Thessalonians 1:10"></A><SPAN class="verseno">10 </SPAN><I>This will happen</I> when He comes to be elevated to a place of magnificence among His sacred people and to amaze all the trusting people because in that day they trust the thing that we witnessed to you about.</P>
+<P><A NAME="Second Thessalonians 1:10"></A><SPAN class="verseno">10 </SPAN><I>This will happen</I> when He comes to be elevated to a place of magnificence among His sacred people and to amaze all the trusting people in that day because you trusted our evidence.</P>
 <P><A NAME="Second Thessalonians 1:11"></A><SPAN class="verseno">11 </SPAN>We also always pray about you that our God might find that you are deserving of the invitation and might fill you with every good notion of goodness and work of trust in ability.</P>
 <P><A NAME="Second Thessalonians 1:12"></A><SPAN class="verseno">12 </SPAN><I>We do this</I> in order that our Master Jesus' name <I>and who He is</I> might be made magnificent in you and you in Him aligned with the generosity of our God and Master Jesus, the Anointed King.</P>
 <TITLE>Second Thessalonians 2</TITLE>
@@ -6778,7 +6778,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="First Timothy 2:3"></A><SPAN class="verseno">3 </SPAN>This is nice and acceptable in the sight of our Rescuer, God.</P>
 <P><A NAME="First Timothy 2:4"></A><SPAN class="verseno">4 </SPAN>He wants all people to be rescued and to come into a correct understanding of truth.</P>
 <P><A NAME="First Timothy 2:5"></A><SPAN class="verseno">5 </SPAN>You see, there is one God. There is also one middleman between God and people, a person, the Anointed King Jesus.</P>
-<P><A NAME="First Timothy 2:6"></A><SPAN class="verseno">6 </SPAN><I>Jesus is</I> the One who gave Himself to pay for everyone's release. The witness of this is given when the times are right.</P>
+<P><A NAME="First Timothy 2:6"></A><SPAN class="verseno">6 </SPAN><I>Jesus is</I> the One who gave Himself to pay for everyone's release. The evidence of this is given when the times are right.</P>
 <P><A NAME="First Timothy 2:7"></A><SPAN class="verseno">7 </SPAN>I was put into this as a public speaker and missionary. I am telling the truth. I am not lying. I am a teacher of non-Jews in trust and truth.</P>
 <P><A NAME="First Timothy 2:8"></A><SPAN class="verseno">8 </SPAN>So it is my intention that men pray in every place raising up holy hands without rage and ponderings.</P>
 <P><A NAME="First Timothy 2:9"></A><SPAN class="verseno">9 </SPAN>It is also my intention that women, in a similar way, decorate themselves in an orderly demeanor with modesty and proper focus, not in hair weaves and gold or pearls or very expensive clothes,</P>
@@ -7071,7 +7071,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Hebrews 3:2"></A><SPAN class="verseno">2 </SPAN>He is trusted by the One who made Him <I>the Head Priest</I> as Moses also was trusted in his whole house.</P>
 <P><A NAME="Hebrews 3:3"></A><SPAN class="verseno">3 </SPAN>You see, <I>all the other head priests were inferior to Moses, but</I> this Head Priest has deserved more magnificence than Moses, inasmuch as the One who constructed the house has more value than the house.</P>
 <P><A NAME="Hebrews 3:4"></A><SPAN class="verseno">4 </SPAN>Every house is constructed by someone, but the One who constructed all things is God.</P>
-<P><A NAME="Hebrews 3:5"></A><SPAN class="verseno">5 </SPAN>And Moses certainly is trusted in His whole house as an attending servant. He was a witness of the things that would be spoken.</P>
+<P><A NAME="Hebrews 3:5"></A><SPAN class="verseno">5 </SPAN>And Moses certainly is trusted in His whole house as an attending servant for evidence of the things that would be spoken.</P>
 <P><A NAME="Hebrews 3:6"></A><SPAN class="verseno">6 </SPAN>But the Anointed King is over His house as a son. We are His house if it is true that we steadily have the anticipation's clear public statement and optimism.</P>
 <P><A NAME="Hebrews 3:7"></A><SPAN class="verseno">7 </SPAN>For this reason, it is just as the Sacred Spirit says, "Today, if you will listen to His voice,</P>
 <P><A NAME="Hebrews 3:8"></A><SPAN class="verseno">8 </SPAN>you should not harden your hearts as your fathers did in their rebelliousness throughout their day of trouble in the backcountry.</P>
@@ -7443,7 +7443,7 @@ Website: https://breakthroughversion.com
 <TITLE>James 5</TITLE>
 <P><A NAME="James 5:1"></A><SPAN class="verseno">1 </SPAN>Now, bring <I>your attention here</I>, you wealthy people. Cry and howl over the miseries coming on you.</P>
 <P><A NAME="James 5:2"></A><SPAN class="verseno">2 </SPAN>Your wealth has rotted, and your clothes have become moth-eaten.</P>
-<P><A NAME="James 5:3"></A><SPAN class="verseno">3 </SPAN>Your gold and silver have become covered with tarnish. Their tarnish will be turned into a witness to you. They will eat your physical body as fire. You stockpiled wealth in the last days.</P>
+<P><A NAME="James 5:3"></A><SPAN class="verseno">3 </SPAN>Your gold and silver have become covered with tarnish. Their tarnish will be turned into evidence to you. They will eat your physical body as fire. You stockpiled wealth in the last days.</P>
 <P><A NAME="James 5:4"></A><SPAN class="verseno">4 </SPAN>Look! The pay of the workers who brought in the crops of your rural areas, the <I>pay</I> that has been robbed by you, yells. And the shouts of the people who harvested have come into the ears of the Master of Sabaoth <I>(Hebrew for army, the name of God's army)</I>.</P>
 <P><A NAME="James 5:5"></A><SPAN class="verseno">5 </SPAN>You had lavish things on the earth, and you lived in luxury. You nurtured your hearts on the day of slaughter.</P>
 <P><A NAME="James 5:6"></A><SPAN class="verseno">6 </SPAN>The person who did what is right, you found him to be guilty. You murdered him. And he wasn't placing himself in opposition to you.</P>
@@ -8068,7 +8068,7 @@ Website: https://breakthroughversion.com
 <P><A NAME="Revelation 15:2"></A><SPAN class="verseno">2 </SPAN>And I saw what seemed like a glassy sea that had been mixed with fire. The people who conquer out of the wild animal, out of his image, and out of the number of his name have stood on the glassy sea and have the harps of God.</P>
 <P><A NAME="Revelation 15:3"></A><SPAN class="verseno">3 </SPAN>They sing the song of Moses (God's slave) and the song of the Lamb. They say, "Your actions are great and amazing, Master, the All-Powerful God. Your ways are right and true, King of the nations.</P>
 <P><A NAME="Revelation 15:4"></A><SPAN class="verseno">4 </SPAN>Who would not in any way fear You, Master? And who will not in any way praise Your name's magnificence? Because only You are holy, because all the nations will arrive and will bow in Your sight, because Your right paths were shown."</P>
-<P><A NAME="Revelation 15:5"></A><SPAN class="verseno">5 </SPAN>After these things, I looked, and the temple of the tent in heaven that is a witness was opened.</P>
+<P><A NAME="Revelation 15:5"></A><SPAN class="verseno">5 </SPAN>After these things, I looked, and the temple of the tent of the evidence in heaven was opened.</P>
 <P><A NAME="Revelation 15:6"></A><SPAN class="verseno">6 </SPAN>The seven angels that have the seven devastations came out of the temple. They have put on clean dazzling linen and gold sashes have been tied around their chests.</P>
 <P><A NAME="Revelation 15:7"></A><SPAN class="verseno">7 </SPAN>One <I>animal</I> from the four animals gave the seven angels seven gold bowls packed full of the anger of the God who lives for the spans of time of the spans of time.</P>
 <P><A NAME="Revelation 15:8"></A><SPAN class="verseno">8 </SPAN>The temple was full of smoke from God's magnificence and from His ability. And no one was able to go into the temple till the seven angels' seven devastations were finished.</P>
